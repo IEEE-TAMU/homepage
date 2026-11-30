@@ -33,6 +33,10 @@ const rawBranches: Record<string, BranchInput> = {
         linkedin: 'josh-rayo-a5880b29b',
       },
       {
+        name: 'Sree Davuluri',
+        position: 'Secretary',
+      },
+      {
         name: 'Andy Luu',
         position: 'Treasurer',
         linkedin: 'andy-luu-777449337',
@@ -53,10 +57,6 @@ const rawBranches: Record<string, BranchInput> = {
         name: 'Caleb Norton',
         position: 'Webmaster',
         linkedin: 'calebnorton',
-      },
-      {
-        name: 'Sree Davuluri',
-        position: 'Flex',
       },
     ],
   },
